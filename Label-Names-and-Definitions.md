@@ -3,12 +3,15 @@ Adopted from [the habitat wiki](https://github.com/habitat-sh/habitat/wiki/Label
 | *TAGS LABELS*            |               Meaning                             |
 |:-------------------------|:--------------------------------------------------|
 | *AREA TAGS*              | What part of the code is relevant.                |
-| A-people                 | People manager and person profile tabs            |
-| A-plugins                | Plugins and their patterns/infrastructure         |
-| A-progress               | Student progress and reports                      |
-| A-sections               | Course section manager and detail tabs            |
-| A-sencha-app             | General app infrastructure, viewport, and navigation |
-| A-settings               | Settings manager and subtabs                      |
+| A-demos-teacher          | Webapp UI: `SlateDemonstrationsTeacher`           |
+| A-demos-student          | Webapp UI: `SlateDemonstrationsStudent`           |
+| A-tasks-library          | Webapp UI: `SlateTasksManager`                    |
+| A-tasks-teacher          | Webapp UI: `SlateTasksTeacher`                    |
+| A-tasks-student          | Webapp UI: `SlateTasksStudent`                    |
+| A-sencha-shared          | Shared UI infrastructure, views, and data models  |
+| A-backend                | Backend CBL models and request handlers           |
+| A-slate-config           | Configuration changes and customizations to Slate |
+| A-admin                  | Webapp UI: `slate-cbl-admin` plugin for SlateAdmin|
 | *CATEGORIZATION TAGS*    | What type of work does the issue refer to.        |
 | C-bug                    | The behavior in question is a bug.                |
 | C-chore                  | Necessary work for core-maintainers that is not a bug or feature. |
